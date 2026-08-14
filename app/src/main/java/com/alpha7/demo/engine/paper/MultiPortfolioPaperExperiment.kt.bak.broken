@@ -1,0 +1,832 @@
+package com.alpha7.demo.engine.paper
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ArmPolicy(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val armId: String, val name: String,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val minScore: Int, val minEvBps: Double, val minTiming: Int, val maxCostBps: Double
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class CandidateOpportunity(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val symbol: String, val score: Int, val netEvBps: Double,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val timing: Int, val costBps: Double, val price: Double
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ArmPosition(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val symbol: String, val qty: Double, val invested: Double,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val entryPrice: Double, val entryFee: Double,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var peak: Double, var current: Double, val openTick: Long
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ArmSnapshot(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val armId: String, val name: String, val equity: Double, val roiPct: Double,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val realized: Double, val unrealized: Double, val fees: Double,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val trades: Int, val wins: Int, val losses: Int,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val winRate: Double, val expectancy: Double, val maxDrawdownPct: Double, val openPositions: Int
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ExperimentSnapshot(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val arms: List<ArmSnapshot>, val observations: Int, val leadingArm: String?
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+class ArmPortfolio(val initialCapital: Double) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var cash = initialCapital
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var fees = 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var realized = 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var trades = 0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var wins = 0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var losses = 0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var peakEquity = initialCapital
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var maxDrawdownPct = 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val positions = mutableMapOf<String, ArmPosition>()
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun markToMarket(prices: Map<String, Double>) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        for ((sym, p) in positions) prices[sym]?.let { p.current = it; if (it > p.peak) p.peak = it }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun equity(): Double { var v = cash; for ((_, p) in positions) v += p.qty * p.current; return v }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun unrealized(): Double { var v = 0.0; for ((_, p) in positions) v += p.qty * p.current - p.invested - p.entryFee; return v }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun open(symbol: String, notional: Double, price: Double, spreadBps: Double, feeBps: Double, tick: Long, side: String = "LONG") {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val exec = price * (1 + spreadBps / 20000.0)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val fee = notional * feeBps / 10000.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        cash -= (notional + fee); fees += fee
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        positions[symbol] = ArmPosition(symbol, notional / exec, notional, exec, fee, exec, exec, tick, side)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun close(symbol: String, px: Double, spreadBps: Double, feeBps: Double) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val p = positions[symbol] ?: return
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val exec = px * (1 - spreadBps / 20000.0)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val gross = p.qty * exec
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val fee = gross * feeBps / 10000.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        cash += gross - fee; fees += fee
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val pnl = if (p.side == "SHORT") p.invested + p.entryFee - gross - fee else gross - fee - p.invested - p.entryFee
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        realized += pnl; trades++; if (pnl > 0) wins++ else losses++
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        positions.remove(symbol)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun updateDrawdown() {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val eq = equity()
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        if (eq > peakEquity) peakEquity = eq
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val dd = if (peakEquity > 0) (peakEquity - eq) / peakEquity * 100.0 else 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        if (dd > maxDrawdownPct) maxDrawdownPct = dd
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+}
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+class MultiPortfolioPaperExperimentEngine(initialCapital: Double = 100.0) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private class ArmRunner(val policy: ArmPolicy, capital: Double) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val pf = ArmPortfolio(capital)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        fun accepts(c: CandidateOpportunity) =
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            c.score >= policy.minScore && c.netEvBps >= policy.minEvBps &&
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            c.timing >= policy.minTiming && c.costBps <= policy.maxCostBps
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val runners = listOf(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("CONTROL", "ALPHA7 Baseline", 500, 0.02, 0, 30.0), initialCapital),
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("TIMING80", "Timing Strict", 500, 0.02, 50, 30.0), initialCapital),
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("COSTDISC", "Cost Disciplined", 550, 0.03, 50, 20.0), initialCapital)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    )
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val feeBps = 10.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val timeStop = 300L
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val trailingBps = 120.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val tpBps = 250.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private var observations = 0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun onTick(tick: Long, candidates: List<CandidateOpportunity>, prices: Map<String, Double>, spreadBps: Map<String, Double>) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        observations += candidates.size
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        for (r in runners) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            r.pf.markToMarket(prices)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            for (sym in r.pf.positions.keys.toList()) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val p = r.pf.positions[sym] ?: continue
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val held = tick - p.openTick
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val moveBps = if (p.entryPrice > 0) { if (p.side == "SHORT") (p.entryPrice - p.current) / p.entryPrice * 10000.0 else (p.current - p.entryPrice) / p.entryPrice * 10000.0 } else 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val takeProfitBps = 25.0  // 0.15% take profit
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val ddBps = if (p.peak > 0) { if (p.side == "SHORT") (p.current - p.peak) / p.peak * 10000.0 else (p.peak - p.current) / p.peak * 10000.0 } else 0.0
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (held >= timeStop || ddBps >= trailingBps || moveBps >= tpBps) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                    android.util.Log.d("ALPHA7_TRADE", "${r.policy.armId} CLOSE ${sym}: entry=${"%.2f".format(p.entryPrice)}, exit=${"%.2f".format(p.current)}, pnl=${"%.3f".format((p.current - p.entryPrice) / p.entryPrice * 100)}%, reason=${if (moveBps >= takeProfitBps) "TAKE_PROFIT" else if (held >= timeStop) "TIME" else if (ddBps >= trailingBps) "TRAIL" else "UNKNOWN"}")
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                    r.pf.close(sym, p.current, spreadBps[sym] ?: 0.0, feeBps)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            for (c in candidates.sortedByDescending { it.netEvBps }) {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.positions.size >= 5) break
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.positions.containsKey(c.symbol)) continue
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (!r.accepts(c)) continue
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val eq = r.pf.equity()
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val notional = minOf(eq * 0.10, r.pf.cash * 0.9, 10.0 * eq / 100.0)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (notional < 1.0) continue
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.open(c.symbol, notional, c.price, spreadBps[c.symbol] ?: 0.0, feeBps, tick, c.direction)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            android.util.Log.d("ALPHA7_TRADE", "${r.policy.armId} OPEN ${c.symbol} [${c.direction}]: price=${"%.2f".format(c.price)}, notional=${"%.2f".format(notional)}, netEV=${"%.4f".format(c.netEvBps)}, score=${c.score}, timing=${c.timing}")
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            r.pf.updateDrawdown()
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun snapshot(): ExperimentSnapshot {
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val snaps = runners.map { r ->
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            val eq = r.pf.equity()
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            ArmSnapshot(
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.policy.armId, r.policy.name, eq,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                (eq - r.pf.initialCapital) / r.pf.initialCapital * 100.0,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.realized, r.pf.unrealized(), r.pf.fees,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.trades, r.pf.wins, r.pf.losses,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.trades > 0) r.pf.wins.toDouble() / r.pf.trades else 0.0,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.trades > 0) r.pf.realized / r.pf.trades else 0.0,
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.maxDrawdownPct, r.pf.positions.size
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            )
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val lead = runners.filter { it.pf.trades >= 5 }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            .maxByOrNull { it.pf.realized / kotlin.math.max(1, it.pf.trades) }?.policy?.armId
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        return ExperimentSnapshot(snaps, observations, lead)
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+}
+                // Anti-Fake #1: Nie otwieraj SHORT jeśli strong uptrend (momentum > 0.5)
+                // Anti-Fake #1: Nie otwieraj LONG jeśli strong downtrend (momentum < -0.5)
+                // Uwaga: nie mamy tu dostępu do features, więc używamy tylko direction z pattern
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score

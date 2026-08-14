@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Alpha7Demo" parent="android:Theme.Material.NoActionBar" />
+</resources>

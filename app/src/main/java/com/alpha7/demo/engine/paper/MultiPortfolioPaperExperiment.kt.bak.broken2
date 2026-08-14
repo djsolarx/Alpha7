@@ -1,0 +1,391 @@
+package com.alpha7.demo.engine.paper
+data class ArmPolicy(
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val armId: String, val name: String,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val minScore: Int, val minEvBps: Double, val minTiming: Int, val maxCostBps: Double
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class CandidateOpportunity(
+    val symbol: String, val score: Int, val netEvBps: Double,
+    val timing: Int, val costBps: Double, val price: Double,
+    val direction: String = "LONG"
+)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ArmPosition(
+    val symbol: String, val qty: Double, val invested: Double,
+    val entryPrice: Double, val entryFee: Double,
+    var peak: Double, var current: Double, val openTick: Long,
+    val side: String = "LONG"
+)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ArmSnapshot(
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val armId: String, val name: String, val equity: Double, val roiPct: Double,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val realized: Double, val unrealized: Double, val fees: Double,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val trades: Int, val wins: Int, val losses: Int,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val winRate: Double, val expectancy: Double, val maxDrawdownPct: Double, val openPositions: Int
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+data class ExperimentSnapshot(
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val arms: List<ArmSnapshot>, val observations: Int, val leadingArm: String?
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+class ArmPortfolio(val initialCapital: Double) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var cash = initialCapital
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var fees = 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var realized = 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var trades = 0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var wins = 0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var losses = 0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var peakEquity = initialCapital
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    var maxDrawdownPct = 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    val positions = mutableMapOf<String, ArmPosition>()
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun markToMarket(prices: Map<String, Double>) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        for ((sym, p) in positions) prices[sym]?.let { p.current = it; if (it > p.peak) p.peak = it }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun equity(): Double { var v = cash; for ((_, p) in positions) v += p.qty * p.current; return v }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun unrealized(): Double { var v = 0.0; for ((_, p) in positions) v += p.qty * p.current - p.invested - p.entryFee; return v }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun open(symbol: String, notional: Double, price: Double, spreadBps: Double, feeBps: Double, tick: Long, side: String = "LONG") {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val exec = price * (1 + spreadBps / 20000.0)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val fee = notional * feeBps / 10000.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        cash -= (notional + fee); fees += fee
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        positions[symbol] = ArmPosition(symbol, notional / exec, notional, exec, fee, exec, exec, tick, side)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun close(symbol: String, px: Double, spreadBps: Double, feeBps: Double) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val p = positions[symbol] ?: return
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val exec = px * (1 - spreadBps / 20000.0)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val gross = p.qty * exec
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val fee = gross * feeBps / 10000.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        cash += gross - fee; fees += fee
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val pnl = if (p.side == "SHORT") p.invested + p.entryFee - gross - fee else gross - fee - p.invested - p.entryFee
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        realized += pnl; trades++; if (pnl > 0) wins++ else losses++
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        positions.remove(symbol)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun updateDrawdown() {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val eq = equity()
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        if (eq > peakEquity) peakEquity = eq
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val dd = if (peakEquity > 0) (peakEquity - eq) / peakEquity * 100.0 else 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        if (dd > maxDrawdownPct) maxDrawdownPct = dd
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+}
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+class MultiPortfolioPaperExperimentEngine(initialCapital: Double = 100.0) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private class ArmRunner(val policy: ArmPolicy, capital: Double) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val pf = ArmPortfolio(capital)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        fun accepts(c: CandidateOpportunity) =
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            c.score >= policy.minScore && c.netEvBps >= policy.minEvBps &&
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            c.timing >= policy.minTiming && c.costBps <= policy.maxCostBps
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val runners = listOf(
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("CONTROL", "ALPHA7 Baseline", 500, 0.02, 0, 30.0), initialCapital),
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("TIMING80", "Timing Strict", 500, 0.02, 50, 30.0), initialCapital),
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        ArmRunner(ArmPolicy("COSTDISC", "Cost Disciplined", 550, 0.03, 50, 20.0), initialCapital)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    )
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val feeBps = 10.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val timeStop = 300L
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val trailingBps = 120.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private val tpBps = 250.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    private var observations = 0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun onTick(tick: Long, candidates: List<CandidateOpportunity>, prices: Map<String, Double>, spreadBps: Map<String, Double>) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        observations += candidates.size
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        for (r in runners) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            r.pf.markToMarket(prices)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            for (sym in r.pf.positions.keys.toList()) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val p = r.pf.positions[sym] ?: continue
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val held = tick - p.openTick
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val moveBps = if (p.entryPrice > 0) { if (p.side == "SHORT") (p.entryPrice - p.current) / p.entryPrice * 10000.0 else (p.current - p.entryPrice) / p.entryPrice * 10000.0 } else 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val takeProfitBps = 25.0  // 0.15% take profit
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val ddBps = if (p.peak > 0) { if (p.side == "SHORT") (p.current - p.peak) / p.peak * 10000.0 else (p.peak - p.current) / p.peak * 10000.0 } else 0.0
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (held >= timeStop || ddBps >= trailingBps || moveBps >= tpBps) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                    android.util.Log.d("ALPHA7_TRADE", "${r.policy.armId} CLOSE ${sym}: entry=${"%.2f".format(p.entryPrice)}, exit=${"%.2f".format(p.current)}, pnl=${"%.3f".format((p.current - p.entryPrice) / p.entryPrice * 100)}%, reason=${if (moveBps >= takeProfitBps) "TAKE_PROFIT" else if (held >= timeStop) "TIME" else if (ddBps >= trailingBps) "TRAIL" else "UNKNOWN"}")
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                    r.pf.close(sym, p.current, spreadBps[sym] ?: 0.0, feeBps)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            for (c in candidates.sortedByDescending { it.netEvBps }) {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.positions.size >= 5) break
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.positions.containsKey(c.symbol)) continue
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (!r.accepts(c)) continue
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val eq = r.pf.equity()
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                val notional = minOf(eq * 0.10, r.pf.cash * 0.9, 10.0 * eq / 100.0)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (notional < 1.0) continue
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.open(c.symbol, notional, c.price, spreadBps[c.symbol] ?: 0.0, feeBps, tick, c.direction)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            android.util.Log.d("ALPHA7_TRADE", "${r.policy.armId} OPEN ${c.symbol} [${c.direction}]: price=${"%.2f".format(c.price)}, notional=${"%.2f".format(notional)}, netEV=${"%.4f".format(c.netEvBps)}, score=${c.score}, timing=${c.timing}")
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            r.pf.updateDrawdown()
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    fun snapshot(): ExperimentSnapshot {
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val snaps = runners.map { r ->
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            val eq = r.pf.equity()
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            ArmSnapshot(
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.policy.armId, r.policy.name, eq,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                (eq - r.pf.initialCapital) / r.pf.initialCapital * 100.0,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.realized, r.pf.unrealized(), r.pf.fees,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.trades, r.pf.wins, r.pf.losses,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.trades > 0) r.pf.wins.toDouble() / r.pf.trades else 0.0,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                if (r.pf.trades > 0) r.pf.realized / r.pf.trades else 0.0,
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+                r.pf.maxDrawdownPct, r.pf.positions.size
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            )
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        val lead = runners.filter { it.pf.trades >= 5 }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+            .maxByOrNull { it.pf.realized / kotlin.math.max(1, it.pf.trades) }?.policy?.armId
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+        return ExperimentSnapshot(snaps, observations, lead)
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+    }
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score
+}
+                if (c.direction == "SHORT" && c.score < 550) continue  // SHORT wymaga wyższego score
+                if (c.direction == "LONG" && c.score < 500) continue  // LONG wymaga niższego score

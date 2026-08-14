@@ -1,0 +1,26 @@
+Initialized native services in: C:\Users\pawel\.gradle\native
+Initialized jansi services in: C:\Users\pawel\.gradle\native
+Received JVM installation metadata from 'C:\Program Files\Java\jdk-26': {JAVA_HOME=C:\Program Files\Java\jdk-26, JAVA_VERSION=26, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=26+35-2893, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=26+35-2893, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+The client will now receive all logging from the daemon (pid: 97256). The daemon log file: C:\Users\pawel\.gradle\daemon\8.7\daemon-97256.out.log
+Starting 4th build in daemon [uptime: 8 mins 6.199 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 16 worker leases.
+Now considering [C:\apki\Alpha7] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Caching disabled for Kotlin DSL script compilation (Settings/TopLevel/stage1) because:
+  Build cache is disabled
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+26
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1s
+Watched directory hierarchies: []
